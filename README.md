@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-atmosphere.svg" alt="Hi, I'm Widhyatma — Atmospheric &amp; Earth Science Banner" width="100%" />
+  <img src="./assets/header-widhyatma.svg" alt="Hi, I'm Widhyatma — Atmospheric &amp; Earth Science Banner" width="100%" />
 </p>
 
 I am a junior researcher specializing in Earth Science data, with a strong emphasis on embedded systems, IoT, and atmospheric monitoring projects. My passion lies in developing innovative solutions that bridge technology and real-world applications. With a background in Data Science from my undergraduate studies, I am deeply committed to advancing research and science through technology-driven approaches.
