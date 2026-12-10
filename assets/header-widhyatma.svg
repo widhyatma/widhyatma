@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="100%" role="img" aria-label="Hi, I&#39;m Widhyatma - Atmospheric Monitoring and Earth Science">
+  <defs>
+    
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="900" height="240" rx="16" ry="16" />
+    </clipPath>
+
+    
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="10%" y2="100%">
+      <stop offset="0%" stop-color="#061224" />
+      <stop offset="42%" stop-color="#0d284d" />
+      <stop offset="78%" stop-color="#154d78" />
+      <stop offset="100%" stop-color="#227599" />
+    </linearGradient>
+
+    
+    <radialGradient id="horizonGlow" cx="76%" cy="88%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <radialGradient id="balloonGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </radialGradient>
+
+    
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1" />
+      <stop offset="45%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+
+    
+    <linearGradient id="groundGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f3b4c" />
+      <stop offset="100%" stop-color="#071d29" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .balloon-float {
+      animation: floatY 5.5s ease-in-out infinite;
+    }
+    .cloud-slow {
+      animation: driftSlow 26s linear infinite;
+    }
+    .cloud-med {
+      animation: driftMed 18s linear infinite;
+    }
+    .pulse-dot {
+      animation: blink 2.2s ease-in-out infinite;
+    }
+    .signal-1 {
+      animation: radioPulse 2.6s ease-out infinite;
+    }
+    .signal-2 {
+      animation: radioPulse 2.6s ease-out 0.65s infinite;
+    }
+    .twinkle {
+      animation: blink 4s ease-in-out infinite;
+    }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes driftSlow {
+      0% { transform: translateX(-20px); opacity: 0.14; }
+      50% { opacity: 0.22; }
+      100% { transform: translateX(45px); opacity: 0.14; }
+    }
+    @keyframes driftMed {
+      0% { transform: translateX(25px); opacity: 0.12; }
+      50% { opacity: 0.2; }
+      100% { transform: translateX(-30px); opacity: 0.12; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes radioPulse {
+      0% { opacity: 0; }
+      35% { opacity: 0.85; }
+      100% { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#bannerClip)">
+    
+    <rect width="900" height="240" fill="url(#skyGrad)" />
+    <rect width="900" height="240" fill="url(#horizonGlow)" />
+
+    
+    <g fill="none" stroke="#bae6fd" stroke-opacity="0.08" stroke-width="1">
+      <path d="M -20 65 Q 240 25, 480 75 T 920 45" stroke-dasharray="5 5" />
+      <path d="M -20 128 Q 260 92, 520 135 T 920 112" stroke-dasharray="3 6" />
+      <path d="M -20 175 Q 300 155, 580 182 T 920 165" />
+    </g>
+
+    
+    <g fill="#e0f2fe">
+      <circle cx="515" cy="24" r="1.1" class="twinkle" />
+      <circle cx="578" cy="18" r="0.9" opacity="0.5" />
+      <circle cx="672" cy="30" r="1.2" class="twinkle" />
+      <circle cx="745" cy="20" r="0.9" opacity="0.45" />
+      <circle cx="820" cy="36" r="1.3" class="twinkle" />
+      <circle cx="868" cy="22" r="0.8" opacity="0.5" />
+      <circle cx="430" cy="22" r="0.9" opacity="0.35" />
+    </g>
+
+    
+    <g class="cloud-slow" fill="#e0f2fe">
+      <path d="M 470 96 C 470 87, 481 82, 490 86 C 495 77, 512 77, 518 86 C 526 85, 533 90, 533 96 Z" />
+      <path d="M 785 78 C 785 71, 794 67, 801 70 C 806 63, 820 63, 825 71 C 832 70, 838 74, 838 78 Z" />
+    </g>
+    <g class="cloud-med" fill="#bae6fd">
+      <path d="M 650 112 C 650 105, 660 101, 668 104 C 674 96, 690 96, 696 105 C 703 104, 710 108, 710 112 Z" />
+    </g>
+
+    
+    
+    
+    <g class="balloon-float">
+      
+      <line x1="600" y1="68" x2="600" y2="95" stroke="#cbd5e1" stroke-width="0.9" stroke-opacity="0.8" />
+      
+      <path d="M 595 79 Q 600 73, 605 79 Z" fill="#f97316" opacity="0.9" />
+      <line x1="595" y1="79" x2="600" y2="86" stroke="#fed7aa" stroke-width="0.6" />
+      <line x1="605" y1="79" x2="600" y2="86" stroke="#fed7aa" stroke-width="0.6" />
+
+      
+      <ellipse cx="600" cy="48" rx="17" ry="18.5" fill="url(#balloonGrad)" />
+      
+      <path d="M 597 66 L 603 66 L 601.5 70 L 598.5 70 Z" fill="#cbd5e1" />
+      
+      <ellipse cx="594" cy="41" rx="4.5" ry="7" fill="#ffffff" opacity="0.65" transform="rotate(-20 594 41)" />
+
+      
+      <rect x="593.5" y="95" width="13" height="9" rx="1.8" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.7" />
+      <line x1="600" y1="104" x2="600" y2="111" stroke="#e2e8f0" stroke-width="0.9" />
+      <circle cx="603.5" cy="99.5" r="1.4" fill="#38bdf8" class="pulse-dot" />
+
+      
+      <path d="M 610 96 A 7 7 0 0 1 610 103" fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-linecap="round" class="signal-1" />
+      <path d="M 614 93 A 11 11 0 0 1 614 106" fill="none" stroke="#7dd3fc" stroke-width="1.1" stroke-linecap="round" class="signal-2" />
+    </g>
+
+    
+    
+    
+    <path d="M 0 218 Q 220 208, 460 212 T 900 202 L 900 240 L 0 240 Z" fill="#0b2c3d" opacity="0.75" />
+    <path d="M 480 214 Q 680 198, 900 206 L 900 240 L 480 240 Z" fill="url(#groundGrad)" />
+    
+    <line x1="535" y1="206" x2="875" y2="206" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1" />
+
+    
+    <g transform="translate(558, 169)">
+      
+      <rect x="0" y="34" width="24" height="3.5" rx="1" fill="#64748b" />
+      
+      <rect x="4.5" y="5" width="15" height="29" rx="1.2" fill="url(#metalGrad)" />
+      
+      <line x1="4.5" y1="12" x2="19.5" y2="12" stroke="#64748b" stroke-width="0.7" opacity="0.6" />
+      
+      <rect x="3" y="2" width="18" height="3.5" rx="1" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.5" />
+      <ellipse cx="12" cy="2" rx="8.5" ry="1.4" fill="#0f172a" opacity="0.55" />
+    </g>
+
+    
+    <g transform="translate(618, 118)">
+      
+      <line x1="20" y1="53" x2="18" y2="88" stroke="#64748b" stroke-width="2.2" />
+      <line x1="56" y1="53" x2="58" y2="88" stroke="#64748b" stroke-width="2.2" />
+      
+      <line x1="13" y1="68" x2="63" y2="83" stroke="#94a3b8" stroke-width="1.3" opacity="0.8" />
+      <line x1="63" y1="68" x2="13" y2="83" stroke="#94a3b8" stroke-width="1.3" opacity="0.8" />
+      
+      <line x1="14" y1="53" x2="12" y2="88" stroke="#cbd5e1" stroke-width="2.8" />
+      <line x1="62" y1="53" x2="64" y2="88" stroke="#cbd5e1" stroke-width="2.8" />
+      
+      <rect x="7" y="51" width="62" height="4" rx="1" fill="#cbd5e1" />
+
+      
+      <rect x="11" y="13" width="54" height="38" rx="1.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.8" />
+
+      
+      <g stroke="#94a3b8" stroke-width="1.3" stroke-linecap="round">
+        
+        <line x1="15" y1="19" x2="34" y2="19" />
+        <line x1="15" y1="24" x2="34" y2="24" />
+        <line x1="15" y1="29" x2="34" y2="29" />
+        <line x1="15" y1="34" x2="34" y2="34" />
+        <line x1="15" y1="39" x2="34" y2="39" />
+        <line x1="15" y1="44" x2="34" y2="44" />
+        
+        <line x1="42" y1="19" x2="61" y2="19" />
+        <line x1="42" y1="24" x2="61" y2="24" />
+        <line x1="42" y1="29" x2="61" y2="29" />
+        <line x1="42" y1="34" x2="61" y2="34" />
+        <line x1="42" y1="39" x2="61" y2="39" />
+        <line x1="42" y1="44" x2="61" y2="44" />
+      </g>
+      
+      <line x1="38" y1="14" x2="38" y2="50" stroke="#94a3b8" stroke-width="1" />
+      <circle cx="35.5" cy="32" r="1.1" fill="#64748b" />
+      <circle cx="40.5" cy="32" r="1.1" fill="#64748b" />
+
+      
+      <rect x="11" y="13" width="54" height="2.5" fill="#94a3b8" opacity="0.45" />
+      
+      <polygon points="4,13 72,10 72,6 4,9" fill="#e2e8f0" />
+      <polygon points="2,9 74,5.5 74,3 2,6.5" fill="#ffffff" />
+    </g>
+
+    
+    <g transform="translate(730, 74)">
+      
+      <rect x="27" y="128" width="16" height="4.5" rx="1" fill="#64748b" />
+      
+      <line x1="35" y1="14" x2="35" y2="129" stroke="#e2e8f0" stroke-width="2.6" />
+
+      
+      <line x1="35" y1="3" x2="35" y2="14" stroke="#94a3b8" stroke-width="1.4" />
+      <circle cx="35" cy="3" r="2" fill="#38bdf8" class="pulse-dot" />
+      <circle cx="35" cy="3" r="6" fill="none" stroke="#38bdf8" stroke-width="0.9" class="signal-1" />
+      <circle cx="35" cy="3" r="10" fill="none" stroke="#7dd3fc" stroke-width="0.8" class="signal-2" />
+
+      
+      <line x1="10" y1="26" x2="60" y2="26" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" />
+
+      
+      <line x1="12" y1="15" x2="12" y2="26" stroke="#cbd5e1" stroke-width="1.6" />
+      <line x1="4" y1="16" x2="20" y2="16" stroke="#e2e8f0" stroke-width="1.2" />
+      <path d="M 4 13 A 3 3 0 0 0 4 19 Z" fill="#f8fafc" />
+      <path d="M 20 13 A 3 3 0 0 1 20 19 Z" fill="#cbd5e1" />
+      <circle cx="12" cy="16" r="1.8" fill="#38bdf8" />
+
+      
+      <line x1="58" y1="15" x2="58" y2="26" stroke="#cbd5e1" stroke-width="1.6" />
+      <line x1="49" y1="16" x2="68" y2="16" stroke="#f8fafc" stroke-width="1.4" />
+      
+      <polygon points="46,16 51,13.5 51,18.5" fill="#38bdf8" />
+      
+      <polygon points="65,16 70,12.5 70,19.5" fill="#e2e8f0" />
+
+      
+      <g transform="translate(8, 58) rotate(-22)">
+        <rect x="0" y="0" width="24" height="14" rx="1.2" fill="#0f294a" stroke="#94a3b8" stroke-width="1.2" />
+        <line x1="8" y1="0" x2="8" y2="14" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.55" />
+        <line x1="16" y1="0" x2="16" y2="14" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.55" />
+        <line x1="0" y1="7" x2="24" y2="7" stroke="#38bdf8" stroke-width="0.6" stroke-opacity="0.55" />
+      </g>
+      <line x1="28" y1="62" x2="35" y2="62" stroke="#94a3b8" stroke-width="1.5" />
+
+      
+      <rect x="27" y="84" width="16" height="20" rx="2" fill="#e2e8f0" stroke="#94a3b8" stroke-width="0.8" />
+      <rect x="30" y="88" width="10" height="4" rx="0.8" fill="#1e293b" />
+      <circle cx="39" cy="98" r="1.4" fill="#22c55e" class="pulse-dot" />
+    </g>
+
+    
+    <g transform="translate(828, 172)">
+      <line x1="12" y1="8" x2="12" y2="34" stroke="#cbd5e1" stroke-width="2" />
+      <rect x="5" y="32" width="14" height="3" rx="1" fill="#64748b" />
+      
+      <ellipse cx="12" cy="8" rx="9" ry="2.2" fill="#f8fafc" />
+      <path d="M 7.5 7.5 A 4.5 4.5 0 0 1 16.5 7.5 Z" fill="#bae6fd" fill-opacity="0.75" stroke="#e0f2fe" stroke-width="0.7" />
+    </g>
+
+    
+    
+    
+    
+    <g transform="translate(42, 34)">
+      <rect x="0" y="0" width="268" height="23" rx="11.5" fill="#0ea5e9" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1" />
+      <circle cx="14" cy="11.5" r="3.2" fill="#38bdf8" class="pulse-dot" />
+      <text x="24" y="15" class="font-mono" font-size="9.5" font-weight="600" fill="#bae6fd" letter-spacing="1.1">
+        DATA SCIENCE • IOT • EARTH SCIENCE
+      </text>
+    </g>
+
+    
+    <text x="42" y="106" class="font-sans" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="-0.6">
+      Hi, I'm Widhyatma
+    </text>
+
+    
+    <text x="42" y="136" class="font-sans" font-size="14.5" font-weight="500" fill="#bae6fd">
+      Junior Researcher in Earth Science &amp; IoT Developer
+    </text>
+    <text x="42" y="159" class="font-sans" font-size="12.5" fill="#94a3b8">
+      Junior Researcher | IoT Developer | Meteorological Data Analyst
+    </text>
+
+    
+    <line x1="42" y1="184" x2="375" y2="184" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1" />
+
+    
+    <rect x="0.5" y="0.5" width="899" height="239" rx="16" ry="16" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1" />
+  </g>
+</svg>
